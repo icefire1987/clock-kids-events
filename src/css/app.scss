@@ -1,0 +1,13 @@
+// app global css
+
+html,
+body {
+  height: 100%;
+  overflow: hidden; // no scrolling; the clock is always full-viewport
+  overscroll-behavior: none; // no bounce/rubber-banding
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none; // disable iOS long-press callout
+  -webkit-tap-highlight-color: transparent;
+}

@@ -1,0 +1,8 @@
+{
+  "7": [
+    { "minute": 0, "icon": "🛌", "label": "Aufstehen" },
+    { "minute": 15, "icon": "🪥", "label": "Zähne geputzt haben" },
+    { "minute": 30, "icon": "👟", "label": "Schuhe angezogen" },
+    { "minute": 45, "icon": "🚲", "label": "Mit Fahrrad losfahren" }
+  ]
+}
