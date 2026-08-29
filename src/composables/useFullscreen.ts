@@ -8,7 +8,8 @@ export interface UseFullscreenReturn {
 
 /** Best-effort Fullscreen API wrapper - fallback for opening the app as a plain Safari tab. */
 export function useFullscreen(): UseFullscreenReturn {
-  const isSupported = typeof document !== 'undefined' && 'requestFullscreen' in document.documentElement;
+  const isSupported =
+    typeof document !== 'undefined' && 'requestFullscreen' in document.documentElement;
   const isFullscreen = ref(Boolean(document.fullscreenElement));
 
   document.addEventListener('fullscreenchange', () => {
