@@ -1,29 +1,41 @@
 {
   "7": [
     {
-      "minute": 15,
+      "minute": 50,
       "icon": "🛌",
       "label": "Aufstehen"
     },
     {
-      "minute": 30,
+      "minute": 10,
       "icon": "👚",
       "label": "Angezogen sein"
     },
     {
-      "minute": 40,
+      "minute": 25,
       "icon": "🪥",
       "label": "Zähne geputzt haben"
     },
     {
-      "minute": 45,
+      "minute": 35,
       "icon": "👟",
       "label": "Schuhe angezogen"
     },
     {
-      "minute": 50,
+      "minute": 40,
       "icon": "🚲",
       "label": "Mit Fahrrad losfahren"
+    }
+  ],
+  "6": [
+    {
+      "minute": 50,
+      "icon": "🛌",
+      "label": "Aufstehen"
+    },
+    {
+      "minute": 10,
+      "icon": "👚",
+      "label": "Angezogen sein"
     }
   ]
 }
